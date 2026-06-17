@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.13.5
+
+### Patch Changes
+
+- 1727258: Improve text insert and snapshot import performance by avoiding duplicate text boundary validation and skipping eager imported change block parsing.
+
 ## 1.13.4
 
 ### Patch Changes
